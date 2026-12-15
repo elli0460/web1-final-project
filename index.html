@@ -8,9 +8,11 @@
 <body>
     <div class="container">
         <header>
+            <img src="images/logo.png" alt="image of the logo" />    
+
             <!--The navigation bar. Links to different parts of the site.
             The orientation will be set in CSS using a flexbox and depend on screen size-->
-            <nav>
+            <nav class="navigation">
                 <ul>
                     <li><a href="#">Home</a></li>
                     <li><a href="#">About Us</a></li>
@@ -25,103 +27,107 @@
                 <button type="submit">Send</button>
             </form>
 
+            <!--Home page-->
+
+            <h1>Welcome to Three Star Media</h1>
+            <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo, aperiam rem voluptatibus, rerum doloribus facere doloremque unde reiciendis dolor nobis quo ex ipsa iusto eius asperiores nesciunt est blanditiis minus?</p>
+            <h4>Connect with us</h4>
+
+
         </header>
 
         <main>
 
             <section>
-                <!--Home page-->
-                <h1>Welcome to Three Star Media</h1>
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo, aperiam rem voluptatibus, rerum doloribus facere doloremque unde reiciendis dolor nobis quo ex ipsa iusto eius asperiores nesciunt est blanditiis minus?</p>
-                <h4>Connect with us</h4>
 
                 <!--Flexbox for the about me page-->
                 <div class="flex-about">
-                    <div class="stack-about-image">
+                    <article class="stack-about-image">
                         <img src="images/about-us.jpg" alt="image of a pingpong table in an office" />    
-                    </div>
+                    </article>
 
-                    <div class="stack-about">
+                    <article class="stack-about">
                         <h2>About Us</h2>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis facilis, aperiam amet corrupti odit illo iure commodi placeat necessitatibus, nemo aspernatur dolor doloremque consectetur neque, ipsum nam officia corporis fuga.</p>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Sed soluta ipsam quia, fuga quidem sint ea veniam, quasi minus officiis nulla vel reiciendis illum delectus quibusdam cumque tenetur ratione quam.</p>                  
-                    </div>
+                    </article>
                 </div>
 
             </section>
 
             <section>
-
+                <!--Services-->
                 <h2>Our Services</h2>
                 <div class="grid-services">
-                    <div class="stack-digital">
+                    <article class="stack-digital">
                         <img src="images/digital.jpg" alt="image of a laptop and phone in use" />
                         <h3>Digital Transformation</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
                         <h4>Digital Plans</h4>
-                    </div>
+                    </article>
 
-                    <div class="stack-marketing">
+                    <article class="stack-marketing">
                         <img src="images/marketing.jpg" alt="image of stats on a laptop" />
                         <h3>Marketing</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
-                        <h4>Marketing Plans</h4>
-                    </div>
+                        <button>Marketing Plans</button>
+                    </article>
 
-                    <div class="stack-video">
+                    <article class="stack-video">
                         <img src="images/video.jpg" alt="image of the youtube logo on a phone" />
                         <h3>Video Production</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
-                        <h4>Video Plans</h4>
-                    </div>
+                        <button>Video Plans</button>
+                    </article>
 
-                    <div class="stack-web">
+                    <article class="stack-web">
                         <img src="images/web.jpg" alt="image of a phone on paper" />
                         <h3>Web Development</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
-                        <h4>Web Plans</h4>
-                    </div>
+                        <button>Web Plans</button>
+                    </article>
 
-                    <div class="stack-print">
+                    <article class="stack-print">
                         <img src="images/print.jpg" alt="image of a newspaper boxes" />
                         <h3>Print</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
-                        <h4>Print Plans</h4>
-                    </div>
-
+                        <button>Print Plans</button>
+                    </article>
                 </div>
-
-            </section>
-
-
-            <section>
-                <h3>Our Vision</h3>
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo voluptates atque neque, at unde alias minus temporibus quos accusamus. Quasi et sapiente iusto. Exercitationem corrupti sunt, velit doloremque doloribus error!</p>
-                <h4>Learn More</h4>
             </section>
 
             <section>
+                <!--Vision-->
+                <article>
+                    <h3>Our Vision</h3>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Nemo voluptates atque neque, at unde alias minus temporibus quos accusamus. Quasi et sapiente iusto. Exercitationem corrupti sunt, velit doloremque doloribus error!</p>
+                    <button>Learn More</button>
+                </article>
+            </section>
+
+            <section>
+                <!--Team-->
                 <h2>Our Team</h2>
                 <div class="flex-team">
-                    <div class="stack-john-image">
+                    <article class="stack-john-image">
                         <img src="images/john.jpg" alt="image of a John" />    
-                    </div>
+                    </article>
 
-                    <div class="stack-about-john">
+                    <article class="stack-about-john">
                         <h3>John Doe</h3>
                         <h5>CEO and Co-owner</h5>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis facilis, aperiam amet corrupti odit illo iure commodi placeat necessitatibus, nemo aspernatur dolor doloremque consectetur neque, ipsum nam officia corporis fuga.</p>
-                    </div>
+                    </article>
 
-                    <div class="stack-bob-image">
+                    <article class="stack-bob-image">
                         <img src="images/bob.jpg" alt="image of a Bob" />    
-                    </div>
+                    </article>
 
-                    <div class="stack-about-bob">
+                    <article class="stack-about-bob">
                         <h3>Bob Rite</h3>
                         <h5>CFO and Co-owner</h5>
                         <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Perspiciatis facilis, aperiam amet corrupti odit illo iure commodi placeat necessitatibus, nemo aspernatur dolor doloremque consectetur neque, ipsum nam officia corporis fuga.</p>
-                    </div>
+                    </article>
                 </div>
 
 
@@ -171,10 +177,11 @@
                 </div>
 
             </section>
-            <footer>© Copyright Three Star Media, 2020</footer>
-            <footer>All images are taken from Unsplash</footer>
-
         </main>
+        <footer>
+            <p>© Copyright Three Star Media, 2020</p>
+            <p>All images are taken from Unsplash</p>
+        </footer>
 
     
 </body>
