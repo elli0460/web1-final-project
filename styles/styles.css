@@ -69,24 +69,18 @@ h1{
     margin-bottom: 1rem;
 
     color: white;
+
 }
 
 h2{
     font-size:2.6em;
+    padding: 0.5em;
+    
+
 }
 
-.navigation{
-    background-color: #c78c06;
-}
-
-.flex-home{
-    background-image: url("../images/main-banner.jpg");
-    background-position: center; 
-    background-repeat: no-repeat; 
-    background-size: cover; 
-    background-color: #cccccc;
-    width:650px;
-    height: 650px;
+p{
+    padding: 0.5em;
 }
 
 h3{
@@ -94,10 +88,66 @@ h3{
     padding: 0.5em;
 }
 
+section{
+    margin-bottom: 3em;
+}
+
+.navigation{
+    background-color: #222;
+    padding: 1em;
+}
+
+nav{
+    display: flex;
+    font-size: 1.6em;
+    
+}
+
+#one{
+    background-color: #c78c06;
+}
+#two{
+    background-color: #c78c06;
+}
+
+.list{
+    padding: 1em;
+}
+
+.stack-home{
+    position: absolute;
+    background-color: rgba(0,0,0,0.5);
+    width: 80%;
+    text-align: center;  
+    top: 30%;
+}
+
+.flex-home{
+  position: relative;
+  max-width: 1200px;
+  margin: 0 auto;
+    img{
+        width: 100%;
+    }
+}
+
+.grid-services button{
+    background-color: #222;
+    color: white;
+}
+
+button{
+    width: 9em;
+    height: 4em;
+    font-size: 22px;
+}
+
+
+
 article div{
     
     padding: 10px;
-    border: 6px solid white;
+   
     background-color: #ffe6ac;
 }
 
@@ -110,5 +160,13 @@ article div{
     .grid-services{
         display:flex;
         gap:1em;
+    }
+
+    .box{
+        padding: 1em;
+        background-color: aquamarine;
+    }
+    button{
+        width: 80%;
     }
 }

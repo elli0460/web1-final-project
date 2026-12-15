@@ -13,17 +13,18 @@
     <div class="container">
         <header>
             <article class="navigation">
-                <img src="images/logo.png" alt="image of the logo" />    
+                   
 
                 <!--The navigation bar. Links to different parts of the site.
                 The orientation will be set in CSS using a flexbox and depend on screen size-->
                 <nav>
                     <ul>
-                        <li><a href="#">Home</a></li>
-                        <li><a href="#">About Us</a></li>
-                        <li><a href="#">Services</a></li>
-                        <li><a href="#">Team</a></li>
-                       <li><a href="#">Contact</a></li>
+                        <img src="images/logo.png" class="list" id="one" alt="image of the logo" /> 
+                        <li class="list" id="two"><a href="#">Home</a></li>
+                        <li class="list" id="three"><a href="#">About Us</a></li>
+                        <li class="list" id="four"><a href="#">Services</a></li>
+                        <li class="list" id="five"><a href="#">Team</a></li>
+                        <li class="list" id="six"><a href="#">Contact</a></li>
                     </ul>
                 </nav>
 
@@ -34,11 +35,14 @@
             </article>
 
             <!--Home page-->
-            <div class="flex-home">
-                <h1>Welcome to Three Star Media</h1>
-                <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo, aperiam rem voluptatibus, rerum doloribus facere doloremque unde reiciendis dolor nobis quo ex ipsa iusto eius asperiores nesciunt est blanditiis minus?</p>
-                <h4>Connect with us</h4>
-            </div>
+            <article class="flex-home">
+                <div class="stack-home">
+                    <h1>Welcome to Three Star Media</h1>
+                    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Explicabo, aperiam rem voluptatibus, rerum doloribus facere doloremque unde reiciendis dolor nobis quo ex ipsa iusto eius asperiores nesciunt est blanditiis minus?</p>
+                    <button>Connect with us</button>
+                </div>
+                <img src="images/about-us.jpg" alt="image of a pingpong table in an office" />
+            </article>
 
 
         </header>
@@ -66,35 +70,35 @@
                 <!--Services-->
                 <h2>Our Services</h2>
                 <article class="grid-services">
-                    <div class="stack-digital">
+                    <div class="box" id="stack-digital">
                         <img src="images/digital.jpg" alt="image of a laptop and phone in use" />
                         <h3>Digital Transformation</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
-                        <h4>Digital Plans</h4>
+                        <button>Digital Plans</button>
                     </div>
 
-                    <div class="stack-marketing">
+                    <div class="box" id="stack-marketing">
                         <img src="images/marketing.jpg" alt="image of stats on a laptop" />
                         <h3>Marketing</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
                         <button>Marketing Plans</button>
                     </div>
 
-                    <div class="stack-video">
+                    <div class="box" id="stack-video">
                         <img src="images/video.jpg" alt="image of the youtube logo on a phone" />
                         <h3>Video Production</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
                         <button>Video Plans</button>
                     </div>
 
-                    <div class="stack-web">
+                    <div class="box" id="stack-web">
                         <img src="images/web.jpg" alt="image of a phone on paper" />
                         <h3>Web Development</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
                         <button>Web Plans</button>
                     </div>
 
-                    <div class="stack-print">
+                    <div class="box" id="stack-print">
                         <img src="images/print.jpg" alt="image of a newspaper boxes" />
                         <h3>Print</h3>
                         <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Nemo sed enim veniam iusto vel illum aliquid provident sint reprehenderit. Minima doloribus odio similique quibusdam modi. Vel repellendus ut sint expedita!</p>
