@@ -109,10 +109,11 @@ nav{
     background-color: #c78c06;
 }
 
-.list{
+nav li{
     padding: 1em;
 }
 
+/* Centers the home page text on the background and adds a semi transparent black box */
 .stack-home{
     position: absolute;
     background-color: rgba(0,0,0,0.5);
@@ -126,7 +127,8 @@ nav{
   position: relative;
   max-width: 1200px;
   margin: 0 auto;
-  
+  color: white;
+
     img{
         width: 100%;
     }
